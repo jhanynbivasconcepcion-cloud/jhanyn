@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open CV</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+        }
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(18, 247, 255, 0.3);
+            border: 1px solid rgba(18, 247, 255, 0.2);
+        }
+        h1 {
+            color: #12f7ff;
+            margin-bottom: 30px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 20px 40px;
+            background: linear-gradient(135deg, #12f7ff 0%, #0a7a80 100%);
+            color: #000;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 20px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(18, 247, 255, 0.4);
+        }
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(18, 247, 255, 0.6);
+        }
+        .instructions {
+            margin-top: 30px;
+            color: #fff;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        .step {
+            background: rgba(18, 247, 255, 0.1);
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 10px;
+            border-left: 4px solid #12f7ff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📄 Generate Your CV PDF</h1>
+        <a href="assets/cv.html" class="btn" target="_blank">Open CV in New Tab</a>
+        
+        <div class="instructions">
+            <div class="step">
+                <strong>Step 1:</strong> Click the button above to open your CV
+            </div>
+            <div class="step">
+                <strong>Step 2:</strong> Press <code>Ctrl+P</code> or click "Download as PDF"
+            </div>
+            <div class="step">
+                <strong>Step 3:</strong> Select "Save as PDF" and save to <code>assets\cv.pdf</code>
+            </div>
+            <div class="step">
+                <strong>Step 4:</strong> Done! Your portfolio download buttons will work!
+            </div>
+        </div>
+    </div>
+</body>
+</html>
